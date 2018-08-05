@@ -1,6 +1,7 @@
 # Instalación
 ## Requisitos
 * Para hacerlo facil podria tener instalado antes Xampp
+* Arranque el `composer update`
 * Cree una base de datos "inventario3"
 * Copie el archivo de configuracion:
  `cp .env.example .env`
