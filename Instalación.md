@@ -2,8 +2,15 @@
 ## Requisitos
 * Para hacerlo facil podria tener instalado antes Xampp
 * Cree una base de datos "inventario3"
-* Suba el respaldo de la base que esta en [base de datos](https://github.com/wcadena/inventarioFinalApp/blob/master/utils/inventario.sql)
-tienes    
+* Copie el archivo de configuracion:
+ `cp .env.example .env`
+* Realizar la inicializacion de la clave
+`$ php artisan key:generate`
+* Ejecutar dos veces el comando migrate
+`$ php artisan migrate`
+* El usuario de administracion y su clave es:
+  * > admin@admin.com
+  * > secret
 * En la dirección C:\Windows\System32\drivers\etc buscar y editar como administrador el archivo "host" y aumentar "127.0.0.1			inventario3.aerogal.dev" 
 * En la dirección que suele por defecto el Xampp crear "C:\xampp\apache\conf\extra" buscar el archivo "httpd-vhosts.conf" y aumente: 
 ```xml
