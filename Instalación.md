@@ -18,7 +18,7 @@
 <VirtualHost *:80>
     ServerAdmin wcadena@outlook.com
     DocumentRoot "C:\xampp\htdocs\inventario3\html"
-    ServerName inventario3.aerogal.dev
+    ServerName localhost
     ErrorLog "logs/dummy-host2.example.com-error.log"
     CustomLog "logs/dummy-host2.example.com-access.log" common
 </VirtualHost>
