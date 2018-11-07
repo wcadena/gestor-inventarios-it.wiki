@@ -9,6 +9,8 @@
 `$ php artisan key:generate`
 * Ejecutar dos veces el comando migrate
 `$ php artisan migrate`
+* Ejecutar los Seeders
+`$ php artisan db:seed --class=ContactosTableSeeder`
 * El usuario de administracion y su clave es:
   * > admin@admin.com
   * > secret
