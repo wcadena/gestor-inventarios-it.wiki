@@ -12,7 +12,7 @@
 * El usuario de administracion y su clave es:
   * > admin@admin.com
   * > secret
-* En la dirección C:\Windows\System32\drivers\etc buscar y editar como administrador el archivo "host" y aumentar "127.0.0.1			inventario3.aerogal.dev" 
+* En la dirección C:\Windows\System32\drivers\etc buscar y editar como administrador el archivo "host" y aumentar "127.0.0.1			localhost" 
 * En la dirección que suele por defecto el Xampp crear "C:\xampp\apache\conf\extra" buscar el archivo "httpd-vhosts.conf" y aumente: 
 ```xml
 <VirtualHost *:80>
