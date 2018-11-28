@@ -11,6 +11,9 @@
 `$ php artisan migrate`
 * Ejecutar los Seeders
 `$ php artisan db:seed --class=ContactosTableSeeder`
+o
+`$ php artisan db:seed`
+
 * El usuario de administracion y su clave es:
   * > admin@admin.com
   * > secret
